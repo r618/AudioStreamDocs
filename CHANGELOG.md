@@ -1107,3 +1107,33 @@ Text documentation moved to Markdown files
 - built w/ FMOD 2.03.15, fixed leaks and hangs on quit on macOS
 
 Tested with FMOD 2.03.15
+
+
+## 3.6.0
+
+Unity 6000.3 LTS
+FMOD 2.03.16
+
+fix/ups
+
+duplicate playback starts
+startup limit on invalid format
+improved playlist retrieval and entries parsing
+buffer backward seeks
+delayed end-of-stream detection
+[fix/improve] long running buffer
+[fix/up] Reduced audio callback work, memory copying, and metadata allocations
+[fix/up] Improved FMOD callback lifetime and cleanup after playback failures
+fixed Editor Enter Play mode: corrected NoAutoStaticsCleanup + AutoStaticsCleanup attributes to be active for Unity 6.5 and up (not Unity 7)
+[fix/up] network failure
+[fix] use unscaled timing for error recovery and end-of-stream detection
+code sanity checks and improvements
+error handling
+
+[fix][hangs after try] : explicit ogg/vorbis refusal of playback
+
+[fix/up] FMOD release and shutdown cleanup
+[fix/up] playback startup
+[fix/up] local url
+
++ OnDisable -> StopAll
