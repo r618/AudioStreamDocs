@@ -1114,7 +1114,7 @@ Tested with FMOD 2.03.15
 - set Unity 6000.3 LTS as submission and base version
 - tested with FMOD 2.03.16
 - better handling of error states when starting playback: fixed error recovery attempts limit on onvalid format, use unscaled timing for error recovery,...
-- will now refuse to play non finite ogg/vorbis before starting to avoid problematic cleanup afterwards
+- will now refuse to play non finite ogg/vorbis format before starting actual playback to avoid problematic cleanup afterwards
 - improved playlist retrieval and entries parsing and local url processing
 - fixed runtime seeking, more robust long runnign buffer and delayed end-of-stream detection
 - reduced audio callback work, memory copying, and metadata allocations
@@ -1122,3 +1122,5 @@ Tested with FMOD 2.03.15
 - fixed/updated Editor Enter Play mode: corrected NoAutoStaticsCleanup + AutoStaticsCleanup attributes to be active for Unity 6.5 and up (not Unity 7)
 
 - OnDisable will now properly clean up running components (have to be started by user/manually if needed again)
+
+- (greatly) reduced and streamlined documentation
