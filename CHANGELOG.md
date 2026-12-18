@@ -1111,29 +1111,14 @@ Tested with FMOD 2.03.15
 
 ## 3.6.0
 
-Unity 6000.3 LTS
-FMOD 2.03.16
+- set Unity 6000.3 LTS as submission and base version
+- tested with FMOD 2.03.16
+- better handling of error states when starting playback: fixed error recovery attempts limit on onvalid format, use unscaled timing for error recovery,...
+- will now refuse to play non finite ogg/vorbis before starting to avoid problematic cleanup afterwards
+- improved playlist retrieval and entries parsing and local url processing
+- fixed runtime seeking, more robust long runnign buffer and delayed end-of-stream detection
+- reduced audio callback work, memory copying, and metadata allocations
+- improved FMOD callback lifetime and cleanup after playback failures and release and shutdown cleanup
+- fixed/updated Editor Enter Play mode: corrected NoAutoStaticsCleanup + AutoStaticsCleanup attributes to be active for Unity 6.5 and up (not Unity 7)
 
-fix/ups
-
-duplicate playback starts
-startup limit on invalid format
-improved playlist retrieval and entries parsing
-buffer backward seeks
-delayed end-of-stream detection
-[fix/improve] long running buffer
-[fix/up] Reduced audio callback work, memory copying, and metadata allocations
-[fix/up] Improved FMOD callback lifetime and cleanup after playback failures
-fixed Editor Enter Play mode: corrected NoAutoStaticsCleanup + AutoStaticsCleanup attributes to be active for Unity 6.5 and up (not Unity 7)
-[fix/up] network failure
-[fix] use unscaled timing for error recovery and end-of-stream detection
-code sanity checks and improvements
-error handling
-
-[fix][hangs after try] : explicit ogg/vorbis refusal of playback
-
-[fix/up] FMOD release and shutdown cleanup
-[fix/up] playback startup
-[fix/up] local url
-
-+ OnDisable -> StopAll
+- OnDisable will now properly clean up running components (have to be started by user/manually if needed again)
