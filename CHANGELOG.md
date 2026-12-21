@@ -1124,3 +1124,10 @@ Tested with FMOD 2.03.15
 - OnDisable will now properly clean up running components (have to be started by user/manually if needed again)
 
 - (greatly) reduced and streamlined documentation
+
+
+## 3.6.1
+
+- code previously optimized using Il2CppSetOption attributes in IL2CPP builds and ENABLE_IL2CPP blocks was rewritten using `fixed` unsafe sample-processing loops
+this also means the `Il2CppSetOptionAttribute` dependency is not needed and was removed
+- verified the assets works in player builds with High Managed Stripping Level

@@ -54,14 +54,6 @@ To save samples from another source, disable `autoStart` and `useThisGameObjectA
 
 Files go to `StreamingAssets` on desktop and [`Application.persistentDataPath`](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) on iOS, Android and WSA. On iOS, enable **Application supports iTunes file sharing** to retrieve recordings from a computer.
 
-## IL2CPP runtime checks
-
-For [IL2CPP builds](https://docs.unity3d.com/6000.3/Documentation/Manual/scripting-backends-il2cpp.html), selected audio methods disable null, array bounds and division-by-zero checks. If your project lacks the `Il2CppSetOptionAttribute` assembly, add it before building.
-
-1. Create a folder under `Assets/` and add an assembly definition named `Il2CppSetOptionAttribute`.
-2. Find `Il2CppSetOptionAttribute.cs` in your Unity installation under `Data/il2cpp` on Windows or `Contents/il2cpp` on macOS, then copy it into the new folder.
-3. Set **Scripting Backend** to **IL2CPP** for the target platform. Unity should set [`ENABLE_IL2CPP`](https://docs.unity3d.com/6000.3/Documentation/Manual/scripting-symbol-reference.html) automatically.
-
 ## Source code license
 
 You may use AudioStream and its source code in any of your projects. Do not publish the source for public access. If you substantially modify the source infrastructure, please include this attribution.
