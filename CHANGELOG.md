@@ -1140,3 +1140,5 @@ this also means the `Il2CppSetOptionAttribute` dependency is not needed and was 
     - added `AudioStreamInputBase.isStarting` - FMOD recording can be cancelled during warmup
     - network clients wait up to 10 seconds for the initial audio configuration, independent of frame rate
     - better error reporting for size/decoder errors
+
+Added SKILL.md document for agents.
