@@ -1144,4 +1144,7 @@ this also means the `Il2CppSetOptionAttribute` dependency is not needed and was 
 
     - added visual approximate audio spread shapes to ResonanceSource and ResonanceInput components
 
+
+    - macOS mixer plugin fixed
+
 Added SKILL.md document for agents.
