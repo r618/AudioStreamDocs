@@ -1134,11 +1134,14 @@ Updates/fixes:
 
     - code previously optimized using Il2CppSetOption attributes in IL2CPP builds and ENABLE_IL2CPP blocks was rewritten using `fixed` unsafe sample-processing loops
 this also means the `Il2CppSetOptionAttribute` dependency is not needed and was removed
+
     - verified the assets works in player builds with High Managed Stripping Level
     
     - playback and decoding now use the URL and cache settings from the start of each run, including during automatic reconnects
     - added `AudioStreamInputBase.isStarting` - FMOD recording can be cancelled during warmup
     - network clients wait up to 10 seconds for the initial audio configuration, independent of frame rate
     - better error reporting for size/decoder errors
+
+    - added visual approximate audio spread shapes to ResonanceSource and ResonanceInput components
 
 Added SKILL.md document for agents.
